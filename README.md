@@ -16,7 +16,6 @@
 - 🛡️ Cybersecurity engineering student focused on **blue-team** work: detection, monitoring and system hardening.
 - 🐧 Comfortable on **Linux** (RHEL, Ubuntu Server, Arch) and with **networking** fundamentals.
 - 💻 I write **C** at 1337 and **Python** for security tooling.
-- 🎯 Looking for a **cybersecurity PFA internship**, July – September 2027.
 
 ### Certifications
 
