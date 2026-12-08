@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Yahya Khaldoune 👋</h1>
+<h1 align="center">I'm Yahya Khaldoune</h1>
 <p align="center">
   <b>Cybersecurity Engineering Student | Networks &amp; Linux</b><br>
   ENSA Khouribga (IRIC) · 1337 Coding School (42 Network) · Casablanca, Morocco
@@ -62,10 +62,8 @@
 
 ### Currently working on
 
-- 🔍 An IDS/SIEM detection lab with **Wazuh + Suricata** in Docker
-- 🔐 An encrypted password manager in Python (AES + PBKDF2)
 - 📚 1337 Common Core and the IRIC engineering cycle
 
 ---
 
-<p align="center"><i>Always up for a CTF.</i> 🚩</p>
+<p align="center"></p>
